@@ -1,5 +1,34 @@
 # SQL-Queries
-My SQL learning journey featuring practice problems, solutions, and important concepts covering SQL fundamentals, joins, aggregate functions, subqueries, window functions, and LeetCode Database 50.
+
+Welcome to my SQL learning repository!
+
+This repository contains my SQL practice solutions, queries, and important concepts as I strengthen my database and problem-solving skills.
+
+## Topics Covered
+
+- SQL Fundamentals
+- Filtering and Sorting
+- Aggregate Functions
+- GROUP BY and HAVING
+- Joins and Unions
+- Subqueries
+- CASE Statements
+- Common Table Expressions (CTEs)
+- Window Functions
+
+## Practice Platforms
+
+- LeetCode Database 50
+- HackerRank SQL
+- GeeksforGeeks SQL
+
+## Goal
+
+To develop strong SQL skills for technical interviews, database management, and software development.
+
+**Language:** SQL
+
+**Maintained by:** Anushri Yadav
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
