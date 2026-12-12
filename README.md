@@ -43,6 +43,7 @@ To develop strong SQL skills for technical interviews, database management, and 
 | [0620-not-boring-movies](https://github.com/Anushri-yadav/SQL-Queries/tree/main/0620-not-boring-movies/) | Easy |
 | [1068-product-sales-analysis-i](https://github.com/Anushri-yadav/SQL-Queries/tree/main/1068-product-sales-analysis-i/) | Easy |
 | [1148-article-views-i](https://github.com/Anushri-yadav/SQL-Queries/tree/main/1148-article-views-i/) | Easy |
+| [1251-average-selling-price](https://github.com/Anushri-yadav/SQL-Queries/tree/main/1251-average-selling-price/) | Easy |
 | [1280-students-and-examinations](https://github.com/Anushri-yadav/SQL-Queries/tree/main/1280-students-and-examinations/) | Easy |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Anushri-yadav/SQL-Queries/tree/main/1378-replace-employee-id-with-the-unique-identifier/) | Easy |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/Anushri-yadav/SQL-Queries/tree/main/1581-customer-who-visited-but-did-not-make-any-transactions/) | Easy |
