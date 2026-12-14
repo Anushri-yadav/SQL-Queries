@@ -35,6 +35,7 @@ To develop strong SQL skills for technical interviews, database management, and 
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0180-consecutive-numbers](https://github.com/Anushri-yadav/SQL-Queries/tree/main/0180-consecutive-numbers/) | Medium |
 | [0197-rising-temperature](https://github.com/Anushri-yadav/SQL-Queries/tree/main/0197-rising-temperature/) | Easy |
 | [0550-game-play-analysis-iv](https://github.com/Anushri-yadav/SQL-Queries/tree/main/0550-game-play-analysis-iv/) | Medium |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/Anushri-yadav/SQL-Queries/tree/main/0570-managers-with-at-least-5-direct-reports/) | Medium |
