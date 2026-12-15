@@ -46,6 +46,7 @@ To develop strong SQL skills for technical interviews, database management, and 
 | [0610-triangle-judgement](https://github.com/Anushri-yadav/SQL-Queries/tree/main/0610-triangle-judgement/) | Easy |
 | [0619-biggest-single-number](https://github.com/Anushri-yadav/SQL-Queries/tree/main/0619-biggest-single-number/) | Easy |
 | [0620-not-boring-movies](https://github.com/Anushri-yadav/SQL-Queries/tree/main/0620-not-boring-movies/) | Easy |
+| [0626-exchange-seats](https://github.com/Anushri-yadav/SQL-Queries/tree/main/0626-exchange-seats/) | Medium |
 | [1045-customers-who-bought-all-products](https://github.com/Anushri-yadav/SQL-Queries/tree/main/1045-customers-who-bought-all-products/) | Medium |
 | [1068-product-sales-analysis-i](https://github.com/Anushri-yadav/SQL-Queries/tree/main/1068-product-sales-analysis-i/) | Easy |
 | [1070-product-sales-analysis-iii](https://github.com/Anushri-yadav/SQL-Queries/tree/main/1070-product-sales-analysis-iii/) | Medium |
