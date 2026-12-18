@@ -41,6 +41,7 @@ To develop strong SQL skills for technical interviews, database management, and 
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/Anushri-yadav/SQL-Queries/tree/main/0570-managers-with-at-least-5-direct-reports/) | Medium |
 | [0577-employee-bonus](https://github.com/Anushri-yadav/SQL-Queries/tree/main/0577-employee-bonus/) | Easy |
 | [0584-find-customer-referee](https://github.com/Anushri-yadav/SQL-Queries/tree/main/0584-find-customer-referee/) | Easy |
+| [0585-investments-in-2016](https://github.com/Anushri-yadav/SQL-Queries/tree/main/0585-investments-in-2016/) | Medium |
 | [0595-big-countries](https://github.com/Anushri-yadav/SQL-Queries/tree/main/0595-big-countries/) | Easy |
 | [0596-classes-with-at-least-5-students](https://github.com/Anushri-yadav/SQL-Queries/tree/main/0596-classes-with-at-least-5-students/) | Easy |
 | [0610-triangle-judgement](https://github.com/Anushri-yadav/SQL-Queries/tree/main/0610-triangle-judgement/) | Easy |
